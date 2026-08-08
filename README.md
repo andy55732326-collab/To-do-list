@@ -1,4 +1,4 @@
-# Project 5 of 20 – To-Do List Manager
+# Project 6 of 20 – To-Do List Manager
 
 A simple Python program that helps you manage your daily tasks. You can add, view, mark, and remove tasks, and your tasks are saved to a file.
 
